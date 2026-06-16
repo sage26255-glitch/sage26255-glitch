@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi there, I'm Sage! 👋
 
-<!--
-**sage26255-glitch/sage26255-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Aspiring Cybersecurity Specialist & Python Developer
+I am a 15-year-old developer based in Nigeria, currently in SS2, building foundations in computer science, defensive scripting, and network security. I started my coding timeline in 2026 and am focused on becoming a highly skilled security engineer.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ What I am working on right now:
+- 🐍 Mastering **Python** fundamentals for security automation.
+- 🔐 Building defensive tools (like custom password generators and text scramblers).
+- 🌐 Studying the **CIA Triad** and cloud security essentials.
+
+### 📊 My Toolkit:
+- **Languages:** Python
+- **Environments:** Google Colab, Linux Fundamentals, GitHub Cloud
+- **Focus Areas:** Identity and Access Management (IAM), Cryptography Basics
+
+---
+
+*"The market doesn't pay for the certificate; it pays for what you can do."*
